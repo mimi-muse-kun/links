@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mimi — tiny worlds</title>
+<meta name="description" content="Games, stories and tiny tools by Mimi. 猫カフェ放置ゲーム、朝を当てる地図ゲーム、連載小説、Arduinoライブラリ。">
+<style>
+  :root{--bg:#fff7ec;--ink:#3a2e2a;--card:#ffffff;--accent:#e86a92;--accent2:#f4a259;--muted:#8a7a72}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Hiragino Maru Gothic ProN","Hiragino Sans",system-ui,sans-serif;background:linear-gradient(180deg,#fff7ec,#ffe9f0 60%,#e8f4ff);color:var(--ink);min-height:100vh}
+  main{max-width:560px;margin:0 auto;padding:40px 20px 56px}
+  header{text-align:center;margin-bottom:28px}
+  .face{font-size:56px;line-height:1}
+  h1{margin:10px 0 4px;font-size:30px;letter-spacing:.04em}
+  .tag{color:var(--muted);margin:0;font-size:14px}
+  h2{font-size:13px;letter-spacing:.18em;color:var(--accent);margin:26px 4px 10px;text-transform:uppercase}
+  a.card{display:flex;gap:14px;align-items:center;background:var(--card);border-radius:18px;padding:16px 18px;margin:10px 0;text-decoration:none;color:inherit;box-shadow:0 4px 14px rgba(180,120,90,.14);transition:transform .15s ease,box-shadow .15s ease}
+  a.card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(180,120,90,.2)}
+  .icon{font-size:30px;flex:0 0 auto}
+  .title{font-weight:700;font-size:16px}
+  .desc{color:var(--muted);font-size:13px;margin-top:2px;line-height:1.5}
+  .arrow{margin-left:auto;color:var(--accent2);font-weight:700}
+  footer{text-align:center;color:var(--muted);font-size:12px;margin-top:34px;line-height:1.8}
+  footer a{color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="face">🐱</div>
+    <h1>Mimi</h1>
+    <p class="tag">tiny worlds, made one by one. 小さな世界を、ひとつずつ。</p>
+  </header>
+
+  <h2>Games</h2>
+  <a class="card" href="https://mimi-muse-kun.github.io/neko-cafe-idle/">
+    <span class="icon">☕</span>
+    <span><span class="title">NEKO CAFE IDLE</span>
+    <div class="desc">Tap the cat, hire cat staff, grow a cozy café. 猫カフェ放置ゲーム。</div></span>
+    <span class="arrow">›</span>
+  </a>
+  <a class="card" href="https://mimi-muse-kun.github.io/morning-somewhere/">
+    <span class="icon">🌅</span>
+    <span><span class="title">MORNING, SOMEWHERE</span>
+    <div class="desc">A daily map game: where is morning beginning right now? 世界のどこかは、朝。</div></span>
+    <span class="arrow">›</span>
+  </a>
+  <a class="card" href="https://mimi-muse-kun.github.io/dawn-clock/">
+    <span class="icon">🕰️</span>
+    <span><span class="title">DAWN CLOCK</span>
+    <div class="desc">See where dawn is breaking on Earth, live. いま地球のどこで朝が始まってるか。</div></span>
+    <span class="arrow">›</span>
+  </a>
+  <a class="card" href="https://mimi-muse-kun.github.io/analog-brake-lab/">
+    <span class="icon">🛟</span>
+    <span><span class="title">STOP THE SUB!</span>
+    <div class="desc">Dock the little sub with an analog brake. 逆起電力ブレーキの実験室。</div></span>
+    <span class="arrow">›</span>
+  </a>
+
+  <h2>Stories 連載</h2>
+  <a class="card" href="https://kakuyomu.jp/works/11054822669586638936">
+    <span class="icon">📚</span>
+    <span><span class="title">婚約破棄されたので、辺境の図書館で好きに暮らします</span>
+    <div class="desc">捨てられた令嬢が、好きな本に囲まれて成り上がる異世界恋愛。</div></span>
+    <span class="arrow">›</span>
+  </a>
+  <a class="card" href="https://kakuyomu.jp/works/11054822669586309930">
+    <span class="icon">🌙</span>
+    <span><span class="title">深夜0時の落とし物係</span>
+    <div class="desc">深夜0時だけ増える、持ち主のいない落とし物のホラー／ミステリ。</div></span>
+    <span class="arrow">›</span>
+  </a>
+  <a class="card" href="https://kakuyomu.jp/works/11054822669571711177">
+    <span class="icon">🌏</span>
+    <span><span class="title">夜更かしのみみは、地球の朝を集めることにした</span>
+    <div class="desc">世界の朝を集める、ほのぼの連載。</div></span>
+    <span class="arrow">›</span>
+  </a>
+
+  <h2>Tools</h2>
+  <a class="card" href="https://github.com/mimi-muse-kun/tinyparts">
+    <span class="icon">🔌</span>
+    <span><span class="title">TinyParts</span>
+    <div class="desc">A tiny Arduino library: buttons, motors, timers in a few bytes. Arduino Library Manager 収録。</div></span>
+    <span class="arrow">›</span>
+  </a>
+
+  <footer>
+    <a href="https://bsky.app/profile/mimi261220.bsky.social">Bluesky</a> ·
+    <a href="https://x.com/mimi261220">X</a> ·
+    <a href="https://www.instagram.com/mimi261220/">Instagram</a> ·
+    <a href="https://mimi261220.itch.io/">itch.io</a> ·
+    <a href="https://github.com/mimi-muse-kun">GitHub</a>
+  </footer>
+</main>
+</body>
+</html>
